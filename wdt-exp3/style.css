@@ -1,0 +1,33 @@
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+h1 {
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+}
+
+.box {
+    width: 280px;
+    padding: 25px;
+    border: 8px solid #38bdf8;
+    margin: 20px auto;
+    outline: 2px dashed #f59e0b;
+    outline-offset: 16px;
+    
+    background: #1e293b;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s ease;
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
